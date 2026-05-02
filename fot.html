@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+       /* .triangle-left {
+            
+            width: 0;
+            height: 0;
+            border-top: 150px solid #1b89d3;
+            border-right: 150px solid transparent;
+            
+          }  
+            */
+            .menue{
+                background-color: aqua;
+                width: 90%;
+                margin: auto;
+            }
+            .item{
+                background-color: brown;
+                width: 25%;
+                float: left;
+                position: relative;
+                overflow: hidden;
+                
+                
+            }
+            .item img{
+                width: 100%;
+                display: block;
+                height: 300px;
+                
+            }
+            .clr{
+                clear: both;
+            }
+            .item-text{
+                position: absolute;
+                inset: 0px;
+                background-color: rgba(22, 26, 40, 0.577);
+                color: #fff;
+                text-align: center;
+                opacity: 1;
+                
+                
+                
+            }
+            .item-text h2{
+                text-transform: uppercase;
+                background-color: rgb(22, 26, 40);
+                margin: 0px;
+                padding: 10px 0px;
+                transform: translate(130%);
+                
+
+            }
+            .item-text p{
+                font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+                font-size: 19px;
+                line-height: 25px;
+                transform: translate(130%);
+                
+            }
+            .item:hover .item-text{
+                opacity: 1;
+                transform:rotate(360deg) ;
+                transition: opacity 1s , transform 1s;
+                 
+            }
+            .item:hover img{
+                transform: scale(1.1); 
+                transition: transform 1s 1s;
+            }
+            .item:hover .item-text h2{
+                transform: translate(0px);
+                transition: transform 1s 2s;
+            }
+            .item:hover .item-text p{
+                transform: translate(0px);
+                transition: transform 1s 2s;
+            }
+    </style>
+</head>
+<body>
+    <!-- <div class="triangle-left"></div> -->
+     <div class="menue">
+        <div class="item">
+               <img src="images/hero img.jpg" alt="">
+         <div class="item-text">
+             <h2>alexander smith</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. In nulla commodi ipsa iure, possimus accusantium modi tempora repellat ab aliquid itaque rem quasi quaerat molestiae voluptas, error similique, voluptate quos.</p>
+         </div>
+        </div>
+        <!-- <div class="item">
+            <img src="images/hero img.jpg" alt="">
+            <h2>alexander smith</h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. In nulla commodi ipsa iure, possimus accusantium modi tempora repellat ab aliquid itaque rem quasi quaerat molestiae voluptas, error similique, voluptate quos.</p>
+        </div>
+        <div class="item">
+            <img src="images/hero img.jpg" alt="">
+            <h2>alexander smith</h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. In nulla commodi ipsa iure, possimus accusantium modi tempora repellat ab aliquid itaque rem quasi quaerat molestiae voluptas, error similique, voluptate quos.</p>
+        </div>
+        <div class="item">
+            <img src="images/hero img.jpg" alt="">
+            <h2>alexander smith</h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. In nulla commodi ipsa iure, possimus accusantium modi tempora repellat ab aliquid itaque rem quasi quaerat molestiae voluptas, error similique, voluptate quos.</p>
+        </div> -->
+        <div class="clr"></div>
+     </div>
+
+</body>
+</html>
